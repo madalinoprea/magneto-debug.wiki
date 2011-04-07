@@ -1,1 +1,12 @@
-Welcome to the magento-debug wiki!
+## Features
+![Magneto Debug Overview](http://moprea.ro/media/uploads/overview.png)
+![Versions Panel](http://moprea.ro/media/uploads/versions_panel.png)
+![Performance Panel](http://moprea.ro/media/uploads/performance_panel.png)
+![Configuration Panel](http://moprea.ro/media/uploads/configuration_panel.png)
+![Controller Panel](http://moprea.ro/media/uploads/controller_panel.png)
+![Models & Queries Panel](http://moprea.ro/media/uploads/models_panel.png)
+![SQL Select](http://moprea.ro/media/uploads/sql_select.png)
+![SQL Explain](http://moprea.ro/media/uploads/sql_explain.png)
+![Layout Handles and Updates](http://moprea.ro/media/uploads/layour_panel.png)
+![Blocks Panel](http://moprea.ro/media/uploads/blocks_panel.png)
+![Templates' Source](http://moprea.ro/media/uploads/template_source.png)
