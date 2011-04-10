@@ -3,7 +3,7 @@
 ![Module Toggle Active](http://moprea.ro/media/uploads/1_module_toggle_active.png)
 ![Module Version Panel](http://moprea.ro/media/uploads/1_module_version_panel.png)
 ![Configuration Panel](http://moprea.ro/media/uploads/2_performance_panel.png)
-![Configuration Panel](http://moprea.ro/media/uploads/3_configuration_panel.png)
+![Configuration Panel](http://moprea.ro/media/uploads/configuration_search.png)
 ![Controller Panel](http://moprea.ro/media/uploads/4_controller_panel.png)
 ![Models & Queries Panel](http://moprea.ro/media/uploads/5_models.png)
 ![SQL Select](http://moprea.ro/media/uploads/6_sql_select.png)
